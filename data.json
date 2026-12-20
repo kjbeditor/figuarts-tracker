@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T14:49:27.941342+00:00",
+  "generated": "2026-12-20T14:59:26.854014+00:00",
   "franchises": [
     {
       "id": "jojo",
@@ -28,21 +28,6 @@
   ],
   "figures": [
     {
-      "id": "FIGURE-032211-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.VI Stone Ocean: Jolyne Cujoh Swarovski Limited Edition",
-      "status": "used",
-      "price_jpy": 38500,
-      "list_price_jpy": 38500,
-      "release_date": "2017-07-31 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/262/FIGURE-032211.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-032211-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
       "id": "FIGURE-052656-R",
       "franchise": "jojo",
       "brand": "medicos",
@@ -55,7 +40,22 @@
       "image": "https://img.amiami.com/images/product/main/193/FIGURE-052656.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-052656-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-032211-R",
+      "franchise": "jojo",
+      "brand": "medicos",
+      "brand_label": "Medicos",
+      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.VI Stone Ocean: Jolyne Cujoh Swarovski Limited Edition",
+      "status": "used",
+      "price_jpy": 38500,
+      "list_price_jpy": 38500,
+      "release_date": "2017-07-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/262/FIGURE-032211.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-032211-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-000778-R",
@@ -70,7 +70,7 @@
       "image": "https://img.amiami.com/images/product/main/132/FIGURE-000778.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-000778-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIG-IPN-4200-R",
@@ -85,22 +85,7 @@
       "image": "https://img.amiami.com/images/product/main/122/FIG-IPN-4200.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-4200-R",
       "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "FIG-IPN-5594-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.III #51 Silver Chariot Second (Hirohiko Araki Specified Color)",
-      "status": "used",
-      "price_jpy": 4180,
-      "list_price_jpy": 4180,
-      "release_date": "2013-03-28 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/124/FIG-IPN-5594.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-5594-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-157901-R",
@@ -115,7 +100,7 @@
       "image": "https://img.amiami.com/images/product/main/244/FIGURE-157901.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-157901-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIG-IPN-3106-R",
@@ -130,37 +115,7 @@
       "image": "https://img.amiami.com/images/product/main/121/FIG-IPN-3106.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-3106-R",
       "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "FIG-IPN-1340-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.III #19 The World 3 Sand Ver.(Hirohiko Araki Specified Color)",
-      "status": "used",
-      "price_jpy": 3850,
-      "list_price_jpy": 3850,
-      "release_date": "2010-09-28 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/103/FIG-IPN-1340.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-1340-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "FIG-IPN-1958-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.II #31 Caesar Anthonio Zeppeli Complete Figure",
-      "status": "used",
-      "price_jpy": 4950,
-      "list_price_jpy": 4950,
-      "release_date": "2013-06-28 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/112/FIG-IPN-1958.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-1958-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-196968-R",
@@ -175,22 +130,37 @@
       "image": "https://img.amiami.com/images/product/main/261/FIGURE-196968.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-196968-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
-      "id": "FIGURE-047913-R",
+      "id": "FIG-IPN-1340-R",
       "franchise": "jojo",
       "brand": "medicos",
       "brand_label": "Medicos",
-      "name": "Super Action Statue JoJo's Bizarre Adventure Part.V P. H.",
+      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.III #19 The World 3 Sand Ver.(Hirohiko Araki Specified Color)",
       "status": "used",
-      "price_jpy": 7480,
-      "list_price_jpy": 7480,
-      "release_date": "2019-10-31 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/192/FIGURE-047913.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-047913-R",
+      "price_jpy": 3850,
+      "list_price_jpy": 3850,
+      "release_date": "2010-09-28 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/103/FIG-IPN-1340.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-1340-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIG-IPN-1958-R",
+      "franchise": "jojo",
+      "brand": "medicos",
+      "brand_label": "Medicos",
+      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.II #31 Caesar Anthonio Zeppeli Complete Figure",
+      "status": "used",
+      "price_jpy": 4950,
+      "list_price_jpy": 4950,
+      "release_date": "2013-06-28 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/112/FIG-IPN-1958.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-1958-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-001417-R",
@@ -205,37 +175,7 @@
       "image": "https://img.amiami.com/images/product/main/133/FIGURE-001417.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-001417-R",
       "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "FIGURE-126003-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue JoJo's Bizarre Adventure Part.5 M.B",
-      "status": "used",
-      "price_jpy": 8030,
-      "list_price_jpy": 8030,
-      "release_date": "2021-09-30 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/212/FIGURE-126003.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-126003-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "FIGURE-046178-R",
-      "franchise": "jojo",
-      "brand": "medicos",
-      "brand_label": "Medicos",
-      "name": "Super Action Statue JoJo's Bizarre Adventure Part.5 Narancia Ghirga & As Complete Figure",
-      "status": "used",
-      "price_jpy": 7480,
-      "list_price_jpy": 7480,
-      "release_date": "2019-08-31 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/191/FIGURE-046178.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-046178-R",
-      "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIG-IPN-1854-R",
@@ -250,7 +190,37 @@
       "image": "https://img.amiami.com/images/product/main/112/FIG-IPN-1854.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-1854-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-047913-R",
+      "franchise": "jojo",
+      "brand": "medicos",
+      "brand_label": "Medicos",
+      "name": "Super Action Statue JoJo's Bizarre Adventure Part.V P. H.",
+      "status": "used",
+      "price_jpy": 7480,
+      "list_price_jpy": 7480,
+      "release_date": "2019-10-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/192/FIGURE-047913.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-047913-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-126003-R",
+      "franchise": "jojo",
+      "brand": "medicos",
+      "brand_label": "Medicos",
+      "name": "Super Action Statue JoJo's Bizarre Adventure Part.5 M.B",
+      "status": "used",
+      "price_jpy": 8030,
+      "list_price_jpy": 8030,
+      "release_date": "2021-09-30 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/212/FIGURE-126003.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-126003-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-004750-R",
@@ -265,22 +235,22 @@
       "image": "https://img.amiami.com/images/product/main/141/FIGURE-004750.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-004750-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
-      "id": "FIG-IPN-5086-R",
+      "id": "FIGURE-046178-R",
       "franchise": "jojo",
       "brand": "medicos",
       "brand_label": "Medicos",
-      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.V #47 Purple Haze Complete Figure",
+      "name": "Super Action Statue JoJo's Bizarre Adventure Part.5 Narancia Ghirga & As Complete Figure",
       "status": "used",
-      "price_jpy": 4400,
-      "list_price_jpy": 4400,
-      "release_date": "2012-11-28 00:00:00",
-      "image": "https://img.amiami.com/images/product/main/123/FIG-IPN-5086.jpg",
-      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-5086-R",
+      "price_jpy": 7480,
+      "list_price_jpy": 7480,
+      "release_date": "2019-08-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/191/FIGURE-046178.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-046178-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIG-IPN-2352-R",
@@ -295,7 +265,22 @@
       "image": "https://img.amiami.com/images/product/main/113/FIG-IPN-2352.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-2352-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIG-IPN-5086-R",
+      "franchise": "jojo",
+      "brand": "medicos",
+      "brand_label": "Medicos",
+      "name": "Super Action Statue - JoJo's Bizarre Adventure Part.V #47 Purple Haze Complete Figure",
+      "status": "used",
+      "price_jpy": 4400,
+      "list_price_jpy": 4400,
+      "release_date": "2012-11-28 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/123/FIG-IPN-5086.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIG-IPN-5086-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-011169-R",
@@ -310,7 +295,7 @@
       "image": "https://img.amiami.com/images/product/main/152/FIGURE-011169.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-011169-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-021462-R",
@@ -325,7 +310,7 @@
       "image": "https://img.amiami.com/images/product/main/163/FIGURE-021462.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-021462-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-152029-R",
@@ -340,7 +325,7 @@
       "image": "https://img.amiami.com/images/product/main/231/FIGURE-152029.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-152029-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-196626-R",
@@ -355,7 +340,7 @@
       "image": "https://img.amiami.com/images/product/main/261/FIGURE-196626.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-196626-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-200292-R",
@@ -370,7 +355,7 @@
       "image": "https://img.amiami.com/images/product/main/262/FIGURE-200292.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-200292-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-178654-R",
@@ -385,7 +370,142 @@
       "image": "https://img.amiami.com/images/product/main/251/FIGURE-178654.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-178654-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-193937-R",
+      "franchise": "jjk",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Yuta Okkotsu -Special Grade Jujutsu Sorcerer- \"Jujutsu Kaisen\"",
+      "status": "used",
+      "price_jpy": 9900,
+      "list_price_jpy": 9900,
+      "release_date": "2026-05-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/254/FIGURE-193937.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-193937-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-120658-R",
+      "franchise": "jjk",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Satoru Gojo \"Jujutsu Kaisen\"",
+      "status": "used",
+      "price_jpy": 6050,
+      "list_price_jpy": 6050,
+      "release_date": "2021-04-30 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/204/FIGURE-120658.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-120658-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-184154-R",
+      "franchise": "jjk",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Jujutsu Kaisen Yuji Itadori [BEST SELECTION] (TAMASHII NATIONS STORE Exclusive)",
+      "status": "used",
+      "price_jpy": 4950,
+      "list_price_jpy": 4950,
+      "release_date": "2024-11-15 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/252/FIGURE-184154.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-184154-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-120657-R",
+      "franchise": "jjk",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Yuji Itadori \"Jujutsu Kaisen\"",
+      "status": "used",
+      "price_jpy": 6050,
+      "list_price_jpy": 6050,
+      "release_date": "2021-03-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/204/FIGURE-120657.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-120657-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-201271-R",
+      "franchise": "mha",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts My Hero Academia Katsuki Bakugo -The Beginning- (Tamashii Web Shoten Exclusive)",
+      "status": "used",
+      "price_jpy": 11000,
+      "list_price_jpy": 11000,
+      "release_date": "2026-05-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/262/FIGURE-201271.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-201271-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-173825-R",
+      "franchise": "mha",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Izuku Midoriya \"My Hero Academia\"",
+      "status": "used",
+      "price_jpy": 7700,
+      "list_price_jpy": 7700,
+      "release_date": "2024-12-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/243/FIGURE-173825.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-173825-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-174964-R",
+      "franchise": "mha",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts Katsuki Bakugo \"My Hero Academia\"",
+      "status": "used",
+      "price_jpy": 9350,
+      "list_price_jpy": 9350,
+      "release_date": "2025-03-31 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/243/FIGURE-174964.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-174964-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-202552-R",
+      "franchise": "mha",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts My Hero Academia Overlay Deku (Tamashii Web Shoten Exclusive)",
+      "status": "used",
+      "price_jpy": 11000,
+      "list_price_jpy": 11000,
+      "release_date": "2026-06-30 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/263/FIGURE-202552.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-202552-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "FIGURE-199725-R",
+      "franchise": "mha",
+      "brand": "shf",
+      "brand_label": "Figuarts",
+      "name": "S.H.Figuarts My Hero Academia Armored All Might (Tamashii Web Shoten Exclusive)",
+      "status": "used",
+      "price_jpy": 12100,
+      "list_price_jpy": 12100,
+      "release_date": "2026-04-30 00:00:00",
+      "image": "https://img.amiami.com/images/product/main/262/FIGURE-199725.jpg",
+      "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-199725-R",
+      "source": "amiami",
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-199727-R",
@@ -400,7 +520,7 @@
       "image": "https://img.amiami.com/images/product/main/262/FIGURE-199727.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-199727-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-147697-R",
@@ -415,7 +535,7 @@
       "image": "https://img.amiami.com/images/product/main/224/FIGURE-147697.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-147697-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-201276-R",
@@ -430,7 +550,7 @@
       "image": "https://img.amiami.com/images/product/main/262/FIGURE-201276.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-201276-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-201575-R",
@@ -445,7 +565,7 @@
       "image": "https://img.amiami.com/images/product/main/262/FIGURE-201575.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-201575-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "FIGURE-150448-R",
@@ -460,7 +580,7 @@
       "image": "https://img.amiami.com/images/product/main/231/FIGURE-150448.jpg",
       "url": "https://www.amiami.com/eng/detail/?gcode=FIGURE-150448-R",
       "source": "amiami",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     }
   ]
 }
